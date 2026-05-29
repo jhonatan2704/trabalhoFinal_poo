@@ -10,6 +10,7 @@ public abstract class Vagao {
     }
 
     public abstract void adicionar(int quantidade);
+    public abstract void remover(int quantidade);
 
     public abstract String tipo();
 

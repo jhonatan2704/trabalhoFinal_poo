@@ -24,8 +24,18 @@ public class Trem {
     }
 
     public void ListarVagoes() {
+        System.out.println("=== Vagões === ");
         for (Vagao vagao : vagaos) {
-            System.out.println("vagao " + vagao.tipo() + " - Capacidade: " + vagao.getCapacidade() + " - Ocupação: " + vagao.getOcupacao());
+            System.out.println(vagao.tipo());
+        }
+    }
+
+    public void buscaDeVagao(String tipo) {
+        for (Vagao vagao : vagaos) {
+            if (vagao.tipo().equalsIgnoreCase(tipo)) {
+                System.out.println("Capacidade: " + vagao.getCapacidade() + " - Ocupação: " + vagao.getOcupacao());
+                break;
+            }
         }
     }
 }

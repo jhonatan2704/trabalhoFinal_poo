@@ -17,6 +17,16 @@ public class VagaoAnimais extends Vagao {
     }
 
     @Override
+    public void remover(int quantidade) {
+        if (ocupacao - quantidade >= 0 && ocupacao - quantidade <= capacidade) {
+            ocupacao -= quantidade;
+            System.out.println("Animais retirados!");
+        } else {
+            System.out.println("Limite de retirada do vagão inválida");
+        }
+    }
+
+    @Override
     public String tipo() {
         return "Animal";
     }

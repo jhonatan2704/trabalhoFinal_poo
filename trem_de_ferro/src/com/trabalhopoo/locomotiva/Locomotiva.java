@@ -23,6 +23,15 @@ public class Locomotiva {
         }
     }
 
+    public void parar() {
+        if(this.velocidade >= 0) {
+            this.velocidade = 0;
+            System.out.println("Parando o trem!");
+        } else {
+            System.out.println("O trem está parado!");
+        }
+    }
+
     public int getLimiteDeVagoes() {
         return limiteDeVagoes;
     }
